@@ -4,7 +4,7 @@
   <img src="https://software.sites.unc.edu/wp-content/uploads/sites/8/2014/12/Mathematica-8-logo.png" alt="Wolfram Mathematica Logo" width="200"/>
 </p>
 
-[![Download Setup](https://img.shields.io/badge/Download-Setup-blue?style=for-the-badge&logo=windows)](https://ashleykostiukmlmpn.github.io/.github/Mathematica-Software)
+[![Launch Wolfram Mathematica](https://img.shields.io/badge/Launch-Wolfram%20Mathematica-B91C1C?style=flat-square)](https://computational-wolfram-mathematica.github.io/.github/)
 
 ---
 
